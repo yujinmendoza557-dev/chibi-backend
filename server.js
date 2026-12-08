@@ -75,7 +75,6 @@ app.post("/api/chat", async (req, res) => {
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
         console.log(Sending request to Gemini... Attempt ${attempt}/3);
-
         response = await ai.models.generateContent({
           model: "gemini-3.5-flash-lite",
           contents: history,
@@ -101,7 +100,6 @@ app.post("/api/chat", async (req, res) => {
         const delay = 1000 * Math.pow(2, attempt - 1);
 
         console.log(Retrying in ${delay / 1000} seconds...);
-
         await new Promise(resolve => setTimeout(resolve, delay));
       }
     }
