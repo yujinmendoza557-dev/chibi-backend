@@ -1,0 +1,19 @@
+{
+  "name": "chibi-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}
+Compose
+Write to Bormeda Raven
